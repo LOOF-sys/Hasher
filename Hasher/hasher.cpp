@@ -1,9 +1,9 @@
 #include "hasher.hpp"
 
 char Base64Chars[] = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
-char Base95Chars[] = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789~!?\\@#$%^&*()_+=-`[]{}|\"';:<>,.+/";
+char Base96Chars[] = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 ~!?\\@#$%^&*()_+=-`[]{}|\"';:<>,.+/";
 
-#define BaseChars Base95Chars
+#define BaseChars Base96Chars
 constexpr uint64_t BaseLimit = (sizeof(BaseChars) - 1);
 
 std::string Hasher_CreateHashOf(uint64_t* data, uint64_t len, bool UseSalts, uint64_t salt, uint64_t salt2)
