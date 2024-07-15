@@ -1,4 +1,5 @@
 #include <iostream>
+#include <windows.h>
 #include <string>
 
 typedef struct uint512_t
